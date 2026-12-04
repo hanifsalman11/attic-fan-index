@@ -944,5 +944,16 @@
     "nfa_sqft": 16.0,
     "nfa_sqin": 2304,
     "date": "2026-12-04"
+  },
+  {
+    "attic_name": "4,000 Sq Ft Home in Warm / Coastal Climate (2.5 CFM/ft²)",
+    "slug": "4000-sq-ft-home-in-warm-coastal-climate-25-cfmft-whole-house-fan-nfa-calculator",
+    "title": "4,000 Sq Ft Home in Warm / Coastal Climate (2.5 CFM/ft²) CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (10,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (13.3 sq ft / 1,915 sq in NFA), and IRC R806.2 soffit/ridge vents for 4,000 Sq Ft Home in Warm / Coastal Climate (2.5 CFM/ft²).",
+    "sqft": 4000,
+    "cfm": 10000,
+    "nfa_sqft": 13.3,
+    "nfa_sqin": 1915,
+    "date": "2026-12-04"
   }
 ]
