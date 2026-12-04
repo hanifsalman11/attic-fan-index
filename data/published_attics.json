@@ -933,5 +933,16 @@
     "nfa_sqft": 9.1,
     "nfa_sqin": 1310,
     "date": "2026-12-03"
+  },
+  {
+    "attic_name": "4,000 Sq Ft Home in Desert / Hot-Dry Climate (3.0 CFM/ft²)",
+    "slug": "4000-sq-ft-home-in-desert-hot-dry-climate-30-cfmft-whole-house-fan-nfa-calculator",
+    "title": "4,000 Sq Ft Home in Desert / Hot-Dry Climate (3.0 CFM/ft²) CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (12,000 CFM / 20.0 ACH), 1:750 attic exhaust Net Free Area (16.0 sq ft / 2,304 sq in NFA), and IRC R806.2 soffit/ridge vents for 4,000 Sq Ft Home in Desert / Hot-Dry Climate (3.0 CFM/ft²).",
+    "sqft": 4000,
+    "cfm": 12000,
+    "nfa_sqft": 16.0,
+    "nfa_sqin": 2304,
+    "date": "2026-12-04"
   }
 ]

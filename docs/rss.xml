@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/attic-fan-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>4,000 Sq Ft Home in Desert / Hot-Dry Climate (3.0 CFM/ft²) CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/attic-fan-index/4000-sq-ft-home-in-desert-hot-dry-climate-30-cfmft-whole-house-fan-nfa-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/attic-fan-index/4000-sq-ft-home-in-desert-hot-dry-climate-30-cfmft-whole-house-fan-nfa-calculator.html</guid>
+      <description>Calculate exact whole-house fan airflow (12,000 CFM / 20.0 ACH), 1:750 attic exhaust Net Free Area (16.0 sq ft / 2,304 sq in NFA), and IRC R806.2 soffit/ridge vents for 4,000 Sq Ft Home in Desert / Hot-Dry Climate (3.0 CFM/ft²).</description>
+    </item>
+    <item>
       <title>3,400 Sq Ft Home in Moderate / Mountain Climate (2.0 CFM/ft²) CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/attic-fan-index/3400-sq-ft-home-in-moderate-mountain-climate-20-cfmft-whole-house-fan-nfa-calculator.html</link>
       <guid>https://hanifsalman11.github.io/attic-fan-index/3400-sq-ft-home-in-moderate-mountain-climate-20-cfmft-whole-house-fan-nfa-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/attic-fan-index/how-far-apart-should-soffit-vents-be-whole-house-fan-nfa-calculator.html</link>
       <guid>https://hanifsalman11.github.io/attic-fan-index/how-far-apart-should-soffit-vents-be-whole-house-fan-nfa-calculator.html</guid>
       <description>Calculate exact whole-house fan airflow (5,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (6.7 sq ft / 965 sq in NFA), and IRC R806.2 soffit/ridge vents for How Far Apart Should Soffit Vents Be.</description>
-    </item>
-    <item>
-      <title>How Many Soffit Vents CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/attic-fan-index/how-many-soffit-vents-whole-house-fan-nfa-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/attic-fan-index/how-many-soffit-vents-whole-house-fan-nfa-calculator.html</guid>
-      <description>Calculate exact whole-house fan airflow (5,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (6.7 sq ft / 965 sq in NFA), and IRC R806.2 soffit/ridge vents for How Many Soffit Vents.</description>
     </item>
   </channel>
 </rss>
