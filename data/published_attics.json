@@ -955,5 +955,16 @@
     "nfa_sqft": 13.3,
     "nfa_sqin": 1915,
     "date": "2026-12-04"
+  },
+  {
+    "attic_name": "4,000 Sq Ft Home in Moderate / Mountain Climate (2.0 CFM/ft²)",
+    "slug": "4000-sq-ft-home-in-moderate-mountain-climate-20-cfmft-whole-house-fan-nfa-calculator",
+    "title": "4,000 Sq Ft Home in Moderate / Mountain Climate (2.0 CFM/ft²) CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (8,000 CFM / 13.3 ACH), 1:750 attic exhaust Net Free Area (10.7 sq ft / 1,541 sq in NFA), and IRC R806.2 soffit/ridge vents for 4,000 Sq Ft Home in Moderate / Mountain Climate (2.0 CFM/ft²).",
+    "sqft": 4000,
+    "cfm": 8000,
+    "nfa_sqft": 10.7,
+    "nfa_sqin": 1541,
+    "date": "2026-12-05"
   }
 ]
