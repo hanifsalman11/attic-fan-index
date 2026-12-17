@@ -966,5 +966,38 @@
     "nfa_sqft": 10.7,
     "nfa_sqin": 1541,
     "date": "2026-12-05"
+  },
+  {
+    "attic_name": "Quiet Cool Whole House Fan",
+    "slug": "quiet-cool-whole-house-fan-whole-house-fan-nfa-calculator",
+    "title": "Quiet Cool Whole House Fan CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (5,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (6.7 sq ft / 965 sq in NFA), and IRC R806.2 soffit/ridge vents for Quiet Cool Whole House Fan.",
+    "sqft": 2000,
+    "cfm": 5000,
+    "nfa_sqft": 6.7,
+    "nfa_sqin": 965,
+    "date": "2026-12-17"
+  },
+  {
+    "attic_name": "Quiet Cool Whole House Fan Not Turning On",
+    "slug": "quiet-cool-whole-house-fan-not-turning-on-whole-house-fan-nfa-calculator",
+    "title": "Quiet Cool Whole House Fan Not Turning On CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (5,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (6.7 sq ft / 965 sq in NFA), and IRC R806.2 soffit/ridge vents for Quiet Cool Whole House Fan Not Turning On.",
+    "sqft": 2000,
+    "cfm": 5000,
+    "nfa_sqft": 6.7,
+    "nfa_sqin": 965,
+    "date": "2026-12-17"
+  },
+  {
+    "attic_name": "Quiet Cool Whole House Fan Switch",
+    "slug": "quiet-cool-whole-house-fan-switch-whole-house-fan-nfa-calculator",
+    "title": "Quiet Cool Whole House Fan Switch CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (5,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (6.7 sq ft / 965 sq in NFA), and IRC R806.2 soffit/ridge vents for Quiet Cool Whole House Fan Switch.",
+    "sqft": 2000,
+    "cfm": 5000,
+    "nfa_sqft": 6.7,
+    "nfa_sqin": 965,
+    "date": "2026-12-17"
   }
 ]
