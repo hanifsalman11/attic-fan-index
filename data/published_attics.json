@@ -999,5 +999,16 @@
     "nfa_sqft": 6.7,
     "nfa_sqin": 965,
     "date": "2026-12-17"
+  },
+  {
+    "attic_name": "Quiet Cool Whole House Fan Timer Switch",
+    "slug": "quiet-cool-whole-house-fan-timer-switch-whole-house-fan-nfa-calculator",
+    "title": "Quiet Cool Whole House Fan Timer Switch CFM, Attic NFA Vent & IRC R806.2 Calculator (2026)",
+    "description": "Calculate exact whole-house fan airflow (5,000 CFM / 16.7 ACH), 1:750 attic exhaust Net Free Area (6.7 sq ft / 965 sq in NFA), and IRC R806.2 soffit/ridge vents for Quiet Cool Whole House Fan Timer Switch.",
+    "sqft": 2000,
+    "cfm": 5000,
+    "nfa_sqft": 6.7,
+    "nfa_sqin": 965,
+    "date": "2026-12-17"
   }
 ]
